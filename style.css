@@ -1,0 +1,117 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+   
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('background.jpg') no-repeat center center;
+    background-size: cover; 
+    
+    direction: ltr; 
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.95); 
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 380px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+    text-decoration: none; 
+}
+
+.icon:hover {
+    transform: scale(1.1);
+}
+
+.facebook,
+.twitter,
+.linkedin {
+    background: linear-gradient(to right, #ff6633, #ff3366, #ff9933); 
+}
+
+.input-group {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.input-group input[type="text"],
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+    text-align: left; 
+}
+
+.input-group label {
+    display: none; 
+}
+
+.input-group input:focus {
+    border-bottom: 2px solid #ff6633;
+}
+
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    margin-bottom: 30px;
+    font-size: 14px;
+    color: #555;
+}
+
+.remember-me input[type="checkbox"] {
+    margin-right: 10px; 
+    margin-left: 0;
+    width: 18px;
+    height: 18px;
+    accent-color: #ff6633;
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(to right, #ff6633, #ff3366, #ff9933);
+    transition: opacity 0.3s;
+    box-shadow: 0 5px 15px rgba(255, 99, 71, 0.4);
+}
+
+.login-button:hover {
+    opacity: 0.9;
+}
